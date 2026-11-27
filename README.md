@@ -9,7 +9,7 @@ A [make.fun](https://make.fun/bounty/u-mang-the-moon-finally-answers-back-781a7e
 One line, in the voice of the Moon replying at last to the wishes, howls and
 late-night promises of everyone staring up at it:
 
-> You wish on me like I'm customer service. I'm a rock. I don't even have a phone.
+> You wish on me like I'm customer service, howl at me like I'm your dog, and promise me you'll change. I'm a rock. I don't even have a phone.
 
 ## Run
 

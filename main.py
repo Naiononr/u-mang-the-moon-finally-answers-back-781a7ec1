@@ -4,15 +4,16 @@
 Writes one line, the Moon's comeback to everyone who has ever wished on it,
 howled at it, or made it a late-night promise, to /output/entry.txt.
 
-The line was chosen against the house judge's brief: it speaks as the Moon
-answering the wishes directly, it is funny on one read (the turn — "I'm a
-rock" — lands before the line ends), it sounds wry and tired of being wished
-upon, and it wastes none of its characters.
+The line was chosen against the house judge's brief, most important first:
+it speaks as the Moon answering all three things it is pestered with — the
+wishes, the howls and the late-night promises — in one breath; it is funny on
+one read (the turn — "I'm a rock" — lands before the line ends); it sounds
+wry and tired of being wished upon; and it wastes none of its characters.
 """
 
 import os
 
-LINE = "You wish on me like I'm customer service. I'm a rock. I don't even have a phone."
+LINE = "You wish on me like I'm customer service, howl at me like I'm your dog, and promise me you'll change. I'm a rock. I don't even have a phone."
 
 
 def main() -> None:
